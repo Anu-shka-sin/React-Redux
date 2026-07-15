@@ -1,0 +1,107 @@
+body {
+  font-family: Roboto, Helvetica, Arial, sans-serif;
+}
+
+#navbar{
+  margin-bottom: 15px;
+  
+}
+
+#cardProduct{
+  box-shadow: 2px 4px 8px rgba(155, 153, 153);
+}
+
+
+#myFoodlogo{
+  font-size: 25px;
+  font-family: 'Times New Roman', Times, serif;
+  color:orange;
+  font-style: italic;
+  font-weight: 800;
+}
+
+.allbutton{
+    font-family: 'Times New Roman', Times, serif;
+  color: grey;
+  font-weight: 500;
+}
+
+.allbutton:hover{
+  color: orange;
+  font-style: italic;
+  font-weight: 500;
+}
+
+.allbutton .fa-cart-shopping {
+  font-size: 22px;
+}
+
+#search{
+  font-family: 'Times New Roman', Times, serif;
+  background-color: orange;
+  border: 1px solid orange;
+  border-left: none;
+  color: white;
+}
+
+#search:hover{
+  background-color: white;
+  border: 1px solid orange;
+  color: orange;
+}
+
+#searchfood{
+  font-family: 'Times New Roman', Times, serif;
+  border: 1px solid orange;
+  color: grey;
+}
+
+#cardmargin{
+  margin-bottom: 18px;
+}
+
+#cardProduct {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+#cardProduct:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+#addtocart{
+  font-family: 'Times New Roman', Times, serif;
+  height: 45px;
+  width: 365px;
+  background-color: orange;
+  color: white;
+  border: none;
+  border-radius: 5px;
+
+}
+#title{
+  font-family: 'Times New Roman', Times, serif;
+  color: black;
+  font-weight: 800;
+}
+
+#description{
+  font-family: 'Times New Roman', Times, serif;
+  color: grey;
+  font-weight: 500;
+}
+
+#price{
+  font-family: 'Times New Roman', Times, serif;
+  color: orange;
+  font-style: italic;
+  font-weight: 500;
+}
+
+#addtocart:hover{
+  background-color: white;
+  color: orange;
+  border: 1px solid orange;
+}
+
